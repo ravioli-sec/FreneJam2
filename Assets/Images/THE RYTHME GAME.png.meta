@@ -1,0 +1,345 @@
+fileFormatVersion: 2
+guid: 71e88357fbaee7143977d5f2dcdea9d8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8061206369799673134
+    second: THE RYTHME GAME_0
+  - first:
+      213: -5830735835873570513
+    second: THE RYTHME GAME_1
+  - first:
+      213: 5932888310837886252
+    second: THE RYTHME GAME_2
+  - first:
+      213: -8573479558172019332
+    second: THE RYTHME GAME_3
+  - first:
+      213: -3275711996769338875
+    second: THE RYTHME GAME_4
+  - first:
+      213: 2273435384477415657
+    second: THE RYTHME GAME_5
+  - first:
+      213: 2681998730670398714
+    second: THE RYTHME GAME_6
+  - first:
+      213: -5959025825270262615
+    second: THE RYTHME GAME_7
+  - first:
+      213: 3120723608396614789
+    second: THE RYTHME GAME_8
+  - first:
+      213: -8357502505673378817
+    second: THE RYTHME GAME_9
+  - first:
+      213: -8040338373930020467
+    second: THE RYTHME GAME_10
+  - first:
+      213: -8939263333154989598
+    second: THE RYTHME GAME_11
+  - first:
+      213: -2368314823030437152
+    second: THE RYTHME GAME_12
+  - first:
+      213: 5479788056137262439
+    second: THE RYTHME GAME_13
+  - first:
+      213: -404853769375193993
+    second: THE RYTHME GAME_14
+  - first:
+      213: 1941268490041228003
+    second: THE RYTHME GAME_15
+  - first:
+      213: 1721872726329663003
+    second: THE RYTHME GAME_16
+  - first:
+      213: 18887763293291166
+    second: THE RYTHME GAME_17
+  - first:
+      213: 4450256549224986636
+    second: THE RYTHME GAME_18
+  - first:
+      213: 4330939251830505456
+    second: THE RYTHME GAME_19
+  - first:
+      213: -3519864790687983996
+    second: THE RYTHME GAME_20
+  - first:
+      213: 2700694180555064736
+    second: THE RYTHME GAME_21
+  - first:
+      213: -827849667949238792
+    second: THE RYTHME GAME_22
+  - first:
+      213: -3423082522381109715
+    second: THE RYTHME GAME_23
+  - first:
+      213: 2722643805258157839
+    second: THE RYTHME GAME_24
+  - first:
+      213: 7396557981110955335
+    second: THE RYTHME GAME_25
+  - first:
+      213: -3646530288879630780
+    second: THE RYTHME GAME_26
+  - first:
+      213: 6157794746294212311
+    second: THE RYTHME GAME_27
+  - first:
+      213: 7747415756576930296
+    second: THE RYTHME GAME_28
+  - first:
+      213: 438311806667485687
+    second: THE RYTHME GAME_29
+  - first:
+      213: -7520341285992339282
+    second: THE RYTHME GAME_30
+  - first:
+      213: 8236294947678428314
+    second: THE RYTHME GAME_31
+  - first:
+      213: -8998545542835987937
+    second: THE RYTHME GAME_32
+  - first:
+      213: 4689486852024527761
+    second: THE RYTHME GAME_33
+  - first:
+      213: -6813610511859454949
+    second: THE RYTHME GAME_34
+  - first:
+      213: 8312227529618381769
+    second: THE RYTHME GAME_35
+  - first:
+      213: 5186999739373252049
+    second: THE RYTHME GAME_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: THE RYTHME GAME_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 668
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da69fa4487d02090800000000000000
+      internalID: -8061206369799673134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE RYTHME GAME_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 324
+        width: 668
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f219d9b56a0151fa0800000000000000
+      internalID: -5830735835873570513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE RYTHME GAME_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 668
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d3f832c7ad55250800000000000000
+      internalID: 5932888310837886252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE RYTHME GAME_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 108
+        width: 668
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75751e14c1e40980800000000000000
+      internalID: -8573479558172019332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE RYTHME GAME_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 668
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50af31e5b455a82d0800000000000000
+      internalID: -3275711996769338875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 067da8c35bbad6f43bfa39dee7c31fb5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":668.0,"y":108.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      THE RYTHME GAME_0: -8061206369799673134
+      THE RYTHME GAME_1: -5830735835873570513
+      THE RYTHME GAME_2: 5932888310837886252
+      THE RYTHME GAME_3: -8573479558172019332
+      THE RYTHME GAME_4: -3275711996769338875
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
